@@ -8,7 +8,7 @@ const Home = () => {
     setIsVisible(true);
   }, []);
 
-  const skills = ['React', 'JavaScript', 'TypeScript', 'Node.js', 'Tailwind CSS', 'Python'];
+  const skills = ['AutoCAD', '3D Modeling', 'SketchUp', 'Space Planning', 'Color Theory', 'Revit'];
   
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-gray-900 text-white">
@@ -72,13 +72,13 @@ const Home = () => {
                   Karthik
                 </h1>
                 <h2 className="text-2xl md:text-3xl text-gray-400 font-light">
-                  Full Stack Developer
+                  Interior Designer
                 </h2>
               </div>
               
               <p className="text-lg text-gray-400 leading-relaxed max-w-xl">
-                I build exceptional digital experiences that are fast, accessible, and visually stunning. 
-                Specialized in modern web technologies and user-centric design.
+                I create beautiful, functional spaces that reflect your personality and enhance your lifestyle. 
+                Specialized in residential and commercial interior design with a focus on modern aesthetics.
               </p>
 
               {/* CTA Buttons */}
@@ -115,7 +115,7 @@ const Home = () => {
           {/* Right Content - Skills Grid */}
           <div className={`transition-all duration-1000 delay-200 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
             <div className="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700">
-              <h3 className="text-xl font-semibold mb-6 text-white">Technical Skills</h3>
+              <h3 className="text-xl font-semibold mb-6 text-white">Design Expertise</h3>
               <div className="grid grid-cols-2 gap-4">
                 {skills.map((skill, index) => (
                   <div
@@ -131,16 +131,16 @@ const Home = () => {
               {/* Stats Section */}
               <div className="grid grid-cols-3 gap-4 mt-8 pt-8 border-t border-slate-700">
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-blue-400">3+</div>
+                  <div className="text-3xl font-bold text-blue-400">5+</div>
                   <div className="text-sm text-gray-400 mt-1">Years Exp</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-blue-400">25+</div>
-                  <div className="text-sm text-gray-400 mt-1">Projects</div>
+                  <div className="text-3xl font-bold text-blue-400">40+</div>
+                  <div className="text-sm text-gray-400 mt-1">Spaces</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-blue-400">15+</div>
-                  <div className="text-sm text-gray-400 mt-1">Clients</div>
+                  <div className="text-3xl font-bold text-blue-400">30+</div>
+                  <div className="text-sm text-gray-400 mt-1">Happy Clients</div>
                 </div>
               </div>
             </div>
